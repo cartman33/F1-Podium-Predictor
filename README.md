@@ -126,12 +126,19 @@ npx hardhat run scripts/deploy.js --network sepolia
 ```bash
 cd frontend
 npm install
+cp .dev.vars.example .dev.vars    # SEPOLIA_RPC_URL에 본인의 RPC 주소 입력
 npm run build
 npx wrangler d1 execute f1-predict-db --local --file=../backend/database/d1-schema.sql
 npx wrangler pages dev dist
 ```
 
-프론트엔드는 같은 출처의 `/api`를 호출하므로 Pages Functions와 함께 띄워야 합니다. `wrangler.toml`의 `SEPOLIA_RPC_URL`에는 본인의 RPC 주소를 넣습니다.
+프론트엔드는 같은 출처의 `/api`를 호출하므로 Pages Functions와 함께 띄워야 합니다.
+
+RPC 주소에는 제공자의 API 키가 들어가므로 저장소에 적지 않습니다. 배포 환경에는 아래 명령이나 Cloudflare 대시보드로 등록합니다.
+
+```bash
+npx wrangler pages secret put SEPOLIA_RPC_URL --project-name f1-podium-predictor
+```
 
 ### Express 백엔드 (초기 구현)
 

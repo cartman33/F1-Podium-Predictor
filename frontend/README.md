@@ -10,6 +10,7 @@ TypeScript, React 19, Vite, Tailwind CSS 4, React Router 7, ethers.js v6, Axios
 
 ```bash
 npm install
+cp .dev.vars.example .dev.vars    # SEPOLIA_RPC_URL 입력
 npm run build
 npx wrangler d1 execute f1-predict-db --local --file=../backend/database/d1-schema.sql
 npx wrangler pages dev dist
@@ -36,4 +37,5 @@ functions/api/[[path]].js    # Cloudflare Pages Functions (API)
 ## 설정
 
 - 컨트랙트 주소: `src/constants/contract.ts`의 `CONTRACT_ADDRESS`
-- D1 데이터베이스와 RPC 주소: `wrangler.toml`
+- D1 데이터베이스: `wrangler.toml`
+- RPC 주소(`SEPOLIA_RPC_URL`): 로컬은 `.dev.vars`, 배포 환경은 Cloudflare Pages 비밀값

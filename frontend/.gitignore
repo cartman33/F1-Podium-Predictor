@@ -24,3 +24,6 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Cloudflare 로컬 비밀값
+.dev.vars

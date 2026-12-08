@@ -10,4 +10,7 @@ database_id = "0689b82d-a44d-4773-a5dd-a6f6a5e294c9"
 
 [vars]
 CONTRACT_ADDRESS = "0x128C8305E5B2172F9129727f210B2f42F23EcB4A"
-SEPOLIA_RPC_URL = "https://eth-sepolia.g.alchemy.com/v2/U79IuSmt3pB3LzuKRuA2I"
+# SEPOLIA_RPC_URL에는 RPC 제공자의 API 키가 들어가므로 이 파일에 적지 않습니다.
+#   배포: npx wrangler pages secret put SEPOLIA_RPC_URL --project-name f1-podium-predictor
+#         (또는 Cloudflare 대시보드 → Pages 프로젝트 → Settings → Variables and Secrets)
+#   로컬: .dev.vars 파일에 SEPOLIA_RPC_URL=... (.dev.vars.example 참고)
