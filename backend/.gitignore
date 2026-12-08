@@ -11,3 +11,6 @@ yarn-error.log*
 .vscode/
 .idea/
 .DS_Store
+
+# Cloudflare 로컬 비밀값
+.dev.vars

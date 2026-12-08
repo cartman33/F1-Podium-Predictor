@@ -1,0 +1,6 @@
+# 이 파일을 .dev.vars로 복사한 뒤 값을 채우세요. (wrangler pages dev가 읽습니다)
+#   cp .dev.vars.example .dev.vars
+# .dev.vars는 .gitignore에 등록돼 있어 커밋되지 않습니다.
+
+# Sepolia RPC 주소 (Alchemy, Infura 등에서 발급)
+SEPOLIA_RPC_URL=
